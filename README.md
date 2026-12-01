@@ -96,19 +96,19 @@ Mengelola data melalui fitur tambah, tampil, ubah, dan hapus.
 
 Pengujian dilakukan menggunakan browser dengan alamat berikut:
 
-| Pengujian | URL |
+| Pengujian | 
 |---|---|
-| Halaman utama | `http://localhost/lab10_php_oop/` |
-| Daftar user | `http://localhost/lab10_php_oop/index.php?page=user/list` |
-| Tambah user | `http://localhost/lab10_php_oop/index.php?page=user/add` |
-| Daftar artikel | `http://localhost/lab10_php_oop/index.php?page=artikel/index` |
-| Tambah artikel | `http://localhost/lab10_php_oop/index.php?page=artikel/tambah` |
-| Daftar kategori | `http://localhost/lab10_php_oop/index.php?page=kategori/index` |
-| Tambah kategori | `http://localhost/lab10_php_oop/index.php?page=kategori/tambah` |
-| Ubah kategori | `http://localhost/lab10_php_oop/index.php?page=kategori/ubah&id=1` |
-| Pengujian 404 | `http://localhost/lab10_php_oop/index.php?page=halaman-tidak-ada` |
+| Halaman utama | screenshot:
+| Daftar user | screenshot:
+| Tambah user | screenshot:
+| Daftar artikel | screenshot:
+| Tambah artikel | screenshot:
+| Daftar kategori | screenshot:
+| Tambah kategori | screenshot:
+| Ubah kategori | screenshot:
+| Pengujian 404 | screenshot:
 
-Catatan: ID kategori pada URL ubah harus disesuaikan dengan ID data yang tersedia di database.
+
 
 ## Keamanan
 Project menerapkan beberapa konsep keamanan, antara lain:
@@ -124,4 +124,3 @@ Kendala yang ditemukan selama praktikum adalah beberapa URL dengan format pendek
 Melalui Praktikum 10, mahasiswa dapat memahami penerapan konsep OOP pada PHP, penggunaan class Form dan Database, pengembangan aplikasi modular, serta pengelolaan halaman menggunakan routing dan front controller.
 ```
 
-**Catatan:** Struktur folder di README perlu disesuaikan jika nama folder pada project-mu berbeda.
