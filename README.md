@@ -103,7 +103,7 @@ Pengujian dilakukan menggunakan browser dengan alamat berikut:
 screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/ddf50fd38a475ffb357ffaac8e1e0595a5760705/Screenshot%202026-12-01%20192325.png)
 
 | Data Barang | 
-screenshot: ![image alt](image url)
+screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/faa06a15f26fe0642d1564731f1e3c2a5f27ae98/Screenshot%202026-12-01%20210918.png)
 
 | Tambah Barang | 
 screenshot:![image alt](image url)
