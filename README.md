@@ -98,15 +98,32 @@ Pengujian dilakukan menggunakan browser dengan alamat berikut:
 
 | Pengujian | 
 |---|---|
-| Halaman utama | screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/ddf50fd38a475ffb357ffaac8e1e0595a5760705/Screenshot%202026-12-01%20192325.png)
-| Daftar user | screenshot:
-| Tambah user | screenshot:
-| Daftar artikel | screenshot:
-| Tambah artikel | screenshot:
-| Daftar kategori | screenshot:
-| Tambah kategori | screenshot:
-| Ubah kategori | screenshot:
-| Pengujian 404 | screenshot:
+| Halaman utama |
+screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/ddf50fd38a475ffb357ffaac8e1e0595a5760705/Screenshot%202026-12-01%20192325.png)
+
+| Daftar user | 
+screenshot: ![image alt](image url)
+
+| Tambah user | 
+screenshot:![image alt](image url)
+
+| Daftar artikel | 
+screenshot: ![image alt](image url)
+
+| Tambah artikel | 
+screenshot: ![image alt](image url)
+
+| Daftar kategori | 
+screenshot: ![image alt](image url)
+
+| Tambah kategori | 
+screenshot: ![image alt](image url)
+
+| Ubah kategori | 
+screenshot: ![image alt](image url)
+
+| Pengujian 404 | 
+screenshot: ![image alt](image url)
 
 
 
