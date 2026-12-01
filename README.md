@@ -112,7 +112,7 @@ screenshot:![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web
 screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/18d952b48987e2f30025767f808542ac7fb60833/Screenshot%202026-12-01%20210935.png)
 
 | Tambah artikel | 
-screenshot: ![image alt](image url)
+screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/21dcbdd9a7a6c3808e25caddeb0e6bc1f5f28125/Screenshot%202026-12-01%20210945.png)
 
 | Daftar kategori | 
 screenshot: ![image alt](image url)
