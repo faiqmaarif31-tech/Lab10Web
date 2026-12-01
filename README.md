@@ -118,7 +118,7 @@ screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10We
 screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/171fe2407463e1583bc5490e8e8f367eb93c4d98/Screenshot%202026-12-01%20210957.png)
 
 | Tambah kategori | 
-screenshot: ![image alt](image url)
+screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/fe11a2ae8f7e48854d63c528c46fef8e54c7e713/Screenshot%202026-12-01%20222505.png)
 
 | Pengujian 404 | 
 screenshot: ![image alt](image url)
