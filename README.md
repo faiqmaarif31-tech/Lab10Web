@@ -98,7 +98,7 @@ Pengujian dilakukan menggunakan browser dengan alamat berikut:
 
 | Pengujian | 
 |---|---|
-| Halaman utama | screenshot:
+| Halaman utama | screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/ddf50fd38a475ffb357ffaac8e1e0595a5760705/Screenshot%202026-12-01%20192325.png)
 | Daftar user | screenshot:
 | Tambah user | screenshot:
 | Daftar artikel | screenshot:
