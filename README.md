@@ -98,13 +98,14 @@ Pengujian dilakukan menggunakan browser dengan alamat berikut:
 
 | Pengujian | 
 |---|---|
+
 | Halaman utama |
 screenshot: ![image alt](image url)(https://github.com/faiqmaarif31-tech/Lab10Web/blob/ddf50fd38a475ffb357ffaac8e1e0595a5760705/Screenshot%202026-12-01%20192325.png)
 
-| Daftar user | 
+| Data Barang | 
 screenshot: ![image alt](image url)
 
-| Tambah user | 
+| Tambah Barang | 
 screenshot:![image alt](image url)
 
 | Daftar artikel | 
@@ -117,9 +118,6 @@ screenshot: ![image alt](image url)
 screenshot: ![image alt](image url)
 
 | Tambah kategori | 
-screenshot: ![image alt](image url)
-
-| Ubah kategori | 
 screenshot: ![image alt](image url)
 
 | Pengujian 404 | 
